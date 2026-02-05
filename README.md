@@ -15,7 +15,7 @@ A comprehensive web scraping solution for extracting job postings from dynamic w
 
 ---
 
-## Installation
+## Installation + Requirements
 
 ### Prerequisites
 
